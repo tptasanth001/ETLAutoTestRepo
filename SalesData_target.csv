@@ -1,0 +1,11 @@
+Country,Company,Month,Sale2018,Sale2019,Sale2020
+India,SequelGate,January,"3,234.00",,"1,935.00"
+India,SequelGate,February,"6,270.00","7,059.00","12,418.26"
+India,SQL School,January,"12,418.26","5,735.48","1,559.87"
+India,SQL School,February,"31,770.26",,"2,937.90"
+India,Contoso,January,"1,271.55","3,236.31","9,945.86"
+India,Contoso,February,"7,372.34","5,995.55","1,303.01"
+India,Fabrikam,January,"5,794.38","9,244.97","5,787.57"
+India,Fabrikam  ,February,,"6,230.00",
+India,Litware,January,,"2,209.73",
+India,Litware,February,,"2,465.00","1,679.88"
